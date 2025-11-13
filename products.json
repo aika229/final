@@ -1,0 +1,7 @@
+[
+  {"id":1,"title":"Classic Chain Handbag","category":"handbags","price":3200,"img":"chanel bag .jpg","gallery":"editorial"},
+  {"id":2,"title":"Noir Perfume 50ml","category":"perfumes","price":120,"img":"70.jpg","gallery":"details"},
+  {"id":3,"title":"Leather Cardholder","category":"accessories","price":210,"img":"CHANEL WHITE WALLET.jpg","gallery":"street"},
+  {"id":4,"title":"Mini Quilted Bag","category":"handbags","price":2700,"img":"99.jpg","gallery":"editorial"},
+  {"id":5,"title":"Blossom Perfume 30ml","category":"perfumes","price":90, "img":"67.jpg","gallery":"details"}
+]
